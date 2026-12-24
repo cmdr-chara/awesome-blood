@@ -394,6 +394,13 @@
       "description": "A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric."
     },
     {
+      "name": "Blood Glass",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/cmdr-chara/blood-glass",
+      "description": "A macOS app that draws Liquid Glass from scratch in Blood and Metal, with draggable panes, a control gallery and pixel comparisons against macOS."
+    },
+    {
       "name": "Firefly",
       "category": "Programs",
       "subcategory": "Demos & Examples",
